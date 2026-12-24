@@ -15,7 +15,10 @@ from sklearn.metrics import (
 # 1. SETTINGS
 # =====================================
 
-DATA_PATH = "../data/train_clean.csv.gz"
+#DATA_PATH = '../data/train_clean.csv.gz'
+from pathlib import Path
+
+DATA_PATH = Path(__file__).resolve().parent.parent / 'data' / 'train_clean.csv.gz'
 
 MAX_RECORDS = None
 # None = use all available records
