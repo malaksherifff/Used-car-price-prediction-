@@ -69,8 +69,6 @@ The full write-up is in [`reports/Shrouq_EDA_Report.pdf`](reports/Shrouq_EDA_Rep
 
 ### Missing values
 
-![Missing values by feature](reports/figures/eda_missing.png)
-
 `size` (71.6%), `cylinders` (41.1%), `condition` (40.0%), `drive` (30.4%), `paint_color` (30.0%) and `type` (21.6%) have the most blanks. The rest are under 4%. Shrouq advised against dropping these columns right away, because the fact that a value is missing may itself be informative.
 
 ### Duplicates and suspicious prices
@@ -84,17 +82,11 @@ The full write-up is in [`reports/Shrouq_EDA_Report.pdf`](reports/Shrouq_EDA_Rep
 
 The mean price (about $56,015) is far above the median ($15,233) because of a few huge values. A log transformation gives a much more balanced shape:
 
-![Log price distribution](reports/figures/eda_log_price.png)
-
 ### Year and mileage
-
-![Year and odometer against log price](reports/figures/eda_year_odometer.png)
 
 Newer cars generally cost more, and higher mileage generally means a lower price.
 
 ### Correlation
-
-![Correlation heatmaps](reports/figures/eda_correlation.png)
 
 | Feature | Pearson (log price) | Spearman (price) |
 |---|---:|---:|
@@ -103,8 +95,6 @@ Newer cars generally cost more, and higher mileage generally means a lower price
 | `lat`, `long` | very weak | very weak |
 
 ### Categorical features
-
-![Median price of the top 15 manufacturers](reports/figures/eda_manufacturer.png)
 
 Medians were compared because they are less affected by fake prices.
 
