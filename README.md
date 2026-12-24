@@ -48,7 +48,7 @@ flowchart LR
     A[Raw data<br/>290,129 rows] --> B[EDA<br/>Shrouq]
     B --> C[Cleaning and<br/>feature engineering<br/>Malak]
     C --> D[Model comparison<br/>Ahmed]
-    D --> E[Tuning<br/>Bahaa and Shrouq]
+    D --> E[Tuning<br/>Bahaa]
     E --> F[Optuna + Native CatBoost<br/>final model]
 ```
 
